@@ -63,7 +63,8 @@
 > ### Basic setup is finished. To configure button calls to your needs do as follows. Select:
 *   MENU > CONFIG 2/3 >  LK8000 SETUP > SYSTEM SETUP and goto page "10.Interface"
 * select "Configure Custom Menu" and select your prefered setup. XCREMOTE will call the first 6 custom menu functions.
-### XCREMOT button functions are as illustrated.
+### XCREMOTE button functions are as illustrated.
+
 
 
 
