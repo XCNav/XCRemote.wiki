@@ -28,7 +28,9 @@
 > ### Open system configuration menu in LK8000
 * GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM
 
-### 3.Gehe auf die Seite ## 22.System ###  über 2x "ZURÜCK"
+### 3.Gehe auf die Seite:
+##  22.System 
+###  über 2x "ZURÜCK"
 
 
 
