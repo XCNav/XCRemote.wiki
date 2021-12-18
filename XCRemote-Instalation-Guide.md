@@ -19,10 +19,14 @@
 # How to config LK8000 for XCRemote ![](https://user-images.githubusercontent.com/78668199/146639030-bee11b58-69a3-43c6-8728-d38dbb2e8b6a.jpg)
 
 ### 1.Lade die XCREMOTELK8000.xci Datei in den LK8000 Ordner auf deinem Endgerät.
-*   Interner Speicher>LK8000>_Configuration
+*   _Interner Speicher>LK8000>_Configuration_
 >###  Download the XCREMOTELK8000.xci File to the LK8000 configuration Folder in your device.
 * Internal memory>LK8000>_Configuration.
 
 ### 2.Öffne die System Konfiguration in LK8000
 * __Goto MENU > KONFIGUR2/3 
 > ### Open system configuration menu in LK8000
+* 
+***
+
+__
