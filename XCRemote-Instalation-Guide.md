@@ -13,6 +13,6 @@
 
 ***
 
-### How to config LK8000 for XCRemote
+### How to config LK8000 for XCRemote ![](https://user-images.githubusercontent.com/78668199/146639030-bee11b58-69a3-43c6-8728-d38dbb2e8b6a.jpg)
 
 1.Lade die XCREMOTELK8000.xci Datei in den LK8000 
