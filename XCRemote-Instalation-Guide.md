@@ -36,10 +36,10 @@
 
 ### 5.Öffne wieder die System Konfiguration in LK8000
 * Goto MENU > KONFIGUR 2/3 > KONFIGUR LK8000 > KONFIGUR SYSTEM und gehe auf die Seite "24.Engeneering Menu"
-### Die Seite wird nur nach Schließen und Wiederöffnen des Setup Menus angezeigt!
+*  Die Seite wird nur nach Schließen und Wiederöffnen des Setup Menus angezeigt!
 > ### Open again system configuration menu in LK8000
 * GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM and goto page "24.Engeneering Menu"
-### This page will only be displayed after closing and reopening the system menu!
+> This page will only be displayed after closing and reopening the system menu!
 
 
 
