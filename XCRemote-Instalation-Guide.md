@@ -39,7 +39,7 @@
 *  Die Seite wird nur nach Schließen und Wiederöffnen des Setup Menus angezeigt!
 > ### Open again system configuration menu in LK8000
 * GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM and goto page "24.Engeneering Menu"
-> This page will only be displayed after closing and reopening the system menu!
+*  This page will only be displayed after closing and reopening the system menu!
 
 
 
