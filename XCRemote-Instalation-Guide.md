@@ -7,10 +7,10 @@
   > Open the menu. Goto Config - system - Look - Language/Input - Events: XCREMOTE.xci
 
 3.Starte XCSOAR neu 
-  
-***
-Restart XCSOAR
+  > Restart XCSOAR
 
 4.Enjoy
+
+***
 
 ###How to config LK8000 for XCRemote
