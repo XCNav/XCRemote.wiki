@@ -52,7 +52,7 @@
 * Goto MENU > CONFIG 2/3 > LK8000 SETUP > DEVICE SETUP
 
 ### 8. Wähle einen noch nicht belegten Geräteplatz. Unter "GERÄT MODELL" wähle "KeyBoard" 2 und verlasse die Einstellungen
-> ### Chose any not yet configurred tab and choose "KeyBoard 2" under devices and leave the settings menu
+> ### Chose any not yet configurred tab and choose "KeyBoard 2" under devices and leave the settings menu.
 
 
 
