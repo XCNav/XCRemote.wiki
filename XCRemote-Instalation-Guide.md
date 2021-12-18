@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/78668199/146640094-9ce2a332-4092-4f67-b387-7cb7b41c3d4b.png)### How to config. XCSOAR for XCRemote.![](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png)
+![](https://user-images.githubusercontent.com/78668199/146640094-9ce2a332-4092-4f67-b387-7cb7b41c3d4b.png)
+### How to config. XCSOAR for XCRemote.![](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png)
 
 1.Lade die XCREMOTE.xci Datei in den XCSOARData Ordner auf deinem Endgerät. 
  >  Download the XCREMOTE.xci file in your XCSOARData folder on your device.
