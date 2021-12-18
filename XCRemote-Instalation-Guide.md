@@ -26,8 +26,7 @@
 ### 2.Öffne die System Konfiguration in LK8000
 * Goto MENU > KONFIGUR 2/3 > KONFIGUR LK8000 > KONFIGUR SYSTEM
 > ### Open system configuration menu in LK8000
-* GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM
-
+* GOTO MENU > CONFIG 2/3 > LK8000 SETUP > SYSTEM SETUP
 ### 3.Gehe auf die Seite: "22.System" über 2x "ZURÜCK"
 > ### Goto page "22.System" via hitting 2x "previous" button
 
@@ -38,11 +37,24 @@
 * Goto MENU > KONFIGUR 2/3 > KONFIGUR LK8000 > KONFIGUR SYSTEM und gehe auf die Seite "24.Engeneering Menu"
 *  Die Seite wird nur nach Schließen und Wiederöffnen des Setup Menus angezeigt!
 > ### Open again system configuration menu in LK8000
-* GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM and goto page "24.Engeneering Menu"
+* GOTO MENU > CONFIG 2/3 >  LK8000 SETUP > SYSTEM SETUP and goto page "24.Engeneering Menu"
 *  This page will only be displayed after closing and reopening the system menu!
 
-### 6.Wähle unter "EREIGNISSE" die XCREMOTELK8000.xci aus und verlasse das Setup menu.
-> Choose XCREMOTELK8000.XCI in the "EVENTS" window and leave the settings menu. 
+### 6.Wähle unter "EREIGNISSE" die XCREMOTELK8000.xci aus und schließe das Setup menu.
+>###  Choose XCREMOTELK8000.XCI in the "EVENTS" window and close the settings menu.
+
+ 
+
+### 7. Öffne diesmal die Geräte Konfiguration
+* Goto MENU > KONFIGUR 2/3 > KONFIGUR LK8000 > KONFIGUR GERÄT
+
+> ###  Now open the device coniguration menu
+* Goto MENU > CONFIG 2/3 > LK8000 SETUP > DEVICE SETUP
+
+### 8. Wähle einen noch nicht belegten Geräteplatz. Unter "GERÄT MODELL" wähle "KeyBoard" 2 und verlasse die Einstellungen
+> ### Chose any not yet configurred tab and choose "KeyBoard 2" under devices and leave the settings menu
+
+
 
 
 
