@@ -41,6 +41,9 @@
 * GOTO MENU > CONFIG 2/3 > CONFIG LK8000 > CONFIG SYSTEM and goto page "24.Engeneering Menu"
 *  This page will only be displayed after closing and reopening the system menu!
 
+### 6.Wähle unter "EREIGNISSE" die XCREMOTELK8000.xci aus und verlasse das Setup menu.
+> Choose XCREMOTELK8000.XCI in the "EVENTS" window and leave the settings menu. 
+
 
 
 
