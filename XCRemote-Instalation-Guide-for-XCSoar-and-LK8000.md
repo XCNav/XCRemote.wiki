@@ -6,7 +6,7 @@
 
 ### 2.Öffne das Menü, wähle:
  *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : XCREMOTE.xci 
-  >###  Open the menu Goto: 
+  >###  Open the menu and goto: 
 *  Config > system > Look > Language/Input > Events: XCREMOTE.xci
 
 ### 3.Starte XCSOAR neu 
