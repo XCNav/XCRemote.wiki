@@ -1,4 +1,4 @@
-### How to config. XCSOAR for XCRemote.
+### How to config. XCSOAR for XCRemote.![](![logo-blue](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png))
 
 1.Lade die XCREMOTE.xci Datei in den XCSOARData Ordner auf deinem Endgerät. 
  >  Download the XCREMOTE.xci file in your XCSOARData folder on your device.
