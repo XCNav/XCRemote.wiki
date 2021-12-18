@@ -1,1 +1,2 @@
-Welcome to the XCRemote wiki!
+Welcome to the XCNav wiki!
+
