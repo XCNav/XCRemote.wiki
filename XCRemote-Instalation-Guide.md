@@ -4,8 +4,8 @@
 ### 1.Lade die XCREMOTE.xci Datei in den XCSOARData Ordner auf deinem Endgerät. 
  > ###  Download the XCREMOTE.xci file in your XCSOARData folder on your device.
 
-### 2.Öffne das Menü, wähle Konfig. - System - Aussehen - Sprache/Eingaben - Ereignisse : XCREMOTE.xci 
-  >###  Open the menu. Goto Config - system - Look - Language/Input - Events: XCREMOTE.xci
+### 2.Öffne das Menü, wähle Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : XCREMOTE.xci 
+  >###  Open the menu. Goto:__ Config > system > Look > Language/Input > Events: XCREMOTE.xci
 
 ### 3.Starte XCSOAR neu 
   >###  Restart XCSOAR
@@ -19,4 +19,8 @@
 ### 1.Lade die XCREMOTELK8000.xci Datei in den LK8000 Ordner auf deinem Endgerät.
 *   Interner Speicher>LK8000>_Configuration
 >###  Download the XCREMOTELK8000.xci File to the LK8000 configuration Folder in your device.
-* Internal memory>LK8000>_configuration.
+* Internal memory>LK8000>_Configuration.
+
+### 2.Öffne die System Konfiguration in LK8000
+* __Goto MENU > KONFIGUR2/3 
+> ### Open system configuration menu in LK8000
