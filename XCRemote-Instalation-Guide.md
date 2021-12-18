@@ -13,4 +13,4 @@
 
 ***
 
-###How to config LK8000 for XCRemote
+### How to config LK8000 for XCRemote
