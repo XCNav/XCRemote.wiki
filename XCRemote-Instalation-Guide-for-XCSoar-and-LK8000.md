@@ -14,7 +14,7 @@
 
 ### 4.Enjoy
 
-![](https://user-images.githubusercontent.com/78668199/146645250-15996eaf-ea04-44c4-b1d2-229816a9e11c.jpg)
+![](https://user-images.githubusercontent.com/78668199/146659654-99eaace9-db85-42c9-a5b5-17a730c64c62.jpg)
 ***
 
 # How to configure LK8000 for XCRemote ![](https://user-images.githubusercontent.com/78668199/146639030-bee11b58-69a3-43c6-8728-d38dbb2e8b6a.jpg)
