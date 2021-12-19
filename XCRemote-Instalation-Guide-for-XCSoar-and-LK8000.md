@@ -14,8 +14,7 @@
 
 ### 4.Enjoy
 
-![Default Buttons] (![20211219_023835](https://user-images.githubusercontent.com/78668199/146659488-15776562-7559-4324-b01a-a023ea83f1c5.jpg))
-
+![](https://user-images.githubusercontent.com/78668199/146645250-15996eaf-ea04-44c4-b1d2-229816a9e11c.jpg)
 ***
 
 # How to configure LK8000 for XCRemote ![](https://user-images.githubusercontent.com/78668199/146639030-bee11b58-69a3-43c6-8728-d38dbb2e8b6a.jpg)
