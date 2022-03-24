@@ -1,13 +1,12 @@
 ![](https://user-images.githubusercontent.com/78668199/146640094-9ce2a332-4092-4f67-b387-7cb7b41c3d4b.png)
 # How to configure XCSOAR for XCRemote.![](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png)
 
-### 1.Installiere die XCREMOTE APP auf deinem ANDROID DEVICE, Die App lädt automatisch die neueste benötigte XCSoar Konfigurationsdatei und verschiebt sie in den XCSOARData Ordner auf deinem Gerät. Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
- > ### Install the XCREMOTE APP on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Alternatively[XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
+### 1.Installiere die [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) auf deinem ANDROID DEVICE, Die App lädt automatisch die neueste benötigte XCSoar Konfigurationsdatei und verschiebt sie in den XCSOARData Ordner auf deinem Gerät. Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
+ > ### Install the [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Alternatively[XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
 ### 2.Öffne das Menü, wähle:
- *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : XCREMOTE.xci oder 
+ *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : wÄHLE CONFIG_XCREMOTE&XCVARIO.XCI oder CONFIG_XCREMOTE.XCI
   >###  Open the menu and goto: 
-*  Config > system > Look > Language/Input > Events: XCREMOTE.xci
-
+*  Config > system > Look > Language/Input > Events:  Choose between CONFIG_XCREMOTE&XCVARIO.XCI or CONFIG_XCREMOTE.XCI
 ### 3.Starte XCSOAR neu 
   >###  Restart XCSOAR
 
