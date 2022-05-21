@@ -1,4 +1,4 @@
-### # Zum Updaten deiner XCRemote gehe folgendermaßen vor:
+_**### Zum Updaten deiner XCRemote gehe folgendermaßen vor:**_
 
  
 
@@ -36,9 +36,9 @@ Eventuell musst du noch einmal neu „pairen“
 
 6. Starte die XCREMOTE App und lasse das Update zu. Wähle die neue Datei in den Einstellungen von XCSOAR und starte XCSOAR neu.
  
+![](https://user-images.githubusercontent.com/78668199/146639196-eead7c95-f88d-4b79-bcfd-1d12bb6880ca.png)
 
-
-### To update, proceed as follows:
+_**### To update, proceed as follows:**_
 
  
 
@@ -59,8 +59,8 @@ Eventuell musst du noch einmal neu „pairen“
  
 
  4.Open a web browser
-
- Enter 192.168.4.1 in the address bar.
+   Enter 192.168.4.1 in the.        
+   address bar.
 
  
 
@@ -68,9 +68,7 @@ Eventuell musst du noch einmal neu „pairen“
 
  
 
- XCREMOTE will start up again in BT mode by itself.
-
- You may need to pair again
+ XCREMOTE will start up again in BT mode by itself. You may need to pair again
 
  
 
