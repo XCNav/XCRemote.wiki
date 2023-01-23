@@ -4,7 +4,7 @@
 ### 1.Installiere die [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) auf deinem ANDROID DEVICE, Die App lädt automatisch die neueste benötigte XCSoar Konfigurationsdatei und verschiebt sie in den XCSOARData Ordner auf deinem Gerät. Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
  > ### Install the [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Alternatively[XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
 ### 2.Öffne das Menü, wähle:
- *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : wÄHLE CONFIG_XCREMOTE&XCVARIO.XCI oder CONFIG_XCREMOTE.XCI
+ *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse : wähle CONFIG_XCREMOTE&XCVARIO.XCI oder CONFIG_XCREMOTE.XCI
   >###  Open the menu and goto: 
 *  Config > system > Look > Language/Input > Events:  Choose between CONFIG_XCREMOTE&XCVARIO.XCI or CONFIG_XCREMOTE.XCI
 ### 3.Starte XCSOAR neu 
