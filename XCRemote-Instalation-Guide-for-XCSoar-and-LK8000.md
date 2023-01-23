@@ -11,10 +11,10 @@
   >###  Restart XCSOAR
 
 ### 4.Wenn Du das XCVARIO verwendest, muss dieses in den XCSoar NMEA Einstellungen auf Platz 1 oder 2 verbunden sein um die Steuerung via XCREMOTE zu ermöglichen. 
-  >### If you use the XCVARIO, thus must be configured on position 1 or 2 in the XCSOAR device settings.
+  >### If you use the XCVARIO, this must be configured on position 1 or 2 in the XCSOAR device settings.
 
-### Stelle das XCVARIO unter SYSTEM>VARIO&S2F>S2F SETTINGS auf "EXTERNAL" um das XCVARIO komplett über deine XCREMOTE zu bedienen
-  >### Go to your XCVARIO settings SYSTEM>VARIO&S2F>S2F and set it to "EXTERNAL"
+### Stelle das XCVARIO unter SYSTEM>VARIO&S2F>S2F SETTINGS auf "EXTERNAL" um das XCVARIO komplett über deine XCREMOTE zu bedienen.
+  >### Go to your XCVARIO settings SYSTEM>VARIO&S2F>S2F and set it to "EXTERNAL" to fully control your Vario via XCREMOTE.
 
 ###Viel Spaß!
   >### Enjoy! 
