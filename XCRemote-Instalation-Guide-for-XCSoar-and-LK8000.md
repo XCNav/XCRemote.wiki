@@ -44,7 +44,7 @@
 * select "Configure Custom Menu" and select your prefered setup. XCREMOTE will call the first 7 custom menu functions.
 ### XCREMOTE button functions are as illustrated.
 
-![](https://user-images.githubusercontent.com/78668199/233832252-9aeca344-0ae8-4a7f-b103-6b32b9d955d4.jpg)
+![](https://user-images.githubusercontent.com/78668199/233833155-43d9c211-4a5d-4c2e-b6e8-75ab9e960dda.jpg)
 
 
 
