@@ -36,7 +36,7 @@
 ### 3. Das Basic Setup ist beendet. Um die Funktion der frei wählbaren Knöpfe auf Deine Bedürfnisse abzustimmen gehe zu:
 * MENU > KONFIGUR 2/3 > KONFIGUR LK8000 > KONFIGUR SYSTEM
 * Gehe zur Seite "10.Bedienung und Auswahl Informationen"
-* Wähle "Konfiguriere Benutzer Menu" Die ersten 6 Punkte können über XCREMOTE abgerufen werden. Konfiguriere nach belieben
+* Wähle "Konfiguriere Benutzer Menu" Die ersten 7 Punkte können über XCREMOTE abgerufen werden. Konfiguriere nach belieben
 ### Die Belegung von XCREMOTE ist wie folgend illustriert:
 
 > ### 3. Basic setup is finished. To configure button calls to your needs do as follows. Select:
@@ -44,7 +44,7 @@
 * select "Configure Custom Menu" and select your prefered setup. XCREMOTE will call the first 7 custom menu functions.
 ### XCREMOTE button functions are as illustrated.
 
-![]https://user-images.githubusercontent.com/78668199/233832252-9aeca344-0ae8-4a7f-b103-6b32b9d955d4.jpg
+![](https://user-images.githubusercontent.com/78668199/233832252-9aeca344-0ae8-4a7f-b103-6b32b9d955d4.jpg)
 
 
 
