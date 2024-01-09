@@ -2,9 +2,13 @@
 # How to configure XCSOAR for XCRemote.![](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png)
 
 ### 1.Installiere die [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) auf deinem ANDROID DEVICE, Die App lädt automatisch die neueste benötigte XCSoar Konfigurationsdatei und verschiebt sie in den XCSOARData Ordner auf deinem Gerät. Ab XCSOAR 7.21 ist Download der jeweiligen .xci-Datei nicht mehr zwingend erforderlich da die Einstellungen bereits in XCSoar hinterlegt sind.
-Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV.XCI](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
- > ### Install the [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Starting XCSOAR 7.21 The download of the respective .xci file is not longer mandatory to operate as it selectable in XCSoar settings
-Alternatively you can download the [XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
+>[!Note]
+>Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV.XCI](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
+
+ > ### Install the [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Starting XCSOAR 7.21 The download of the respective .xci file is not longer mandatory to operate as it selectable in XCSoar settings.
+
+>[!Note]
+>Alternatively you can download the [XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
 ### 2.Öffne das Menü, wähle:
  *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse > Download und lade die GLB_XCI-remote-XCNav.xci file. oder wähle die heruntergeladene CONFIG_XCREMOTE&XCVARIO.XCI oder CONFIG_XCREMOTE.XCI
   >###  Open the menu and goto: 
