@@ -1,22 +1,14 @@
 ![](https://user-images.githubusercontent.com/78668199/146640094-9ce2a332-4092-4f67-b387-7cb7b41c3d4b.png)
 # How to configure XCSOAR for XCRemote.![](https://user-images.githubusercontent.com/78668199/146639123-76a5c750-f4a9-486b-abfe-ce4242ac47f9.png)
 
-### 1.Installiere die [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) auf deinem ANDROID DEVICE, Die App lädt automatisch die neueste benötigte XCSoar Konfigurationsdatei und verschiebt sie in den XCSOARData Ordner auf deinem Gerät. Ab XCSOAR 7.21 ist Download der jeweiligen .xci-Datei nicht mehr zwingend erforderlich da die Einstellungen bereits in XCSoar hinterlegt sind.
->[!Note]
->Alternativ kannst Du die [XCREMOTE.XCI or XCREMOTEXCV.XCI](https://github.com/XCNav/XCRemote) Datei von unserer GitHub Seite laden. Speichere diese in den XCSOARData Ordner auf deinem Endgerät. 
-
- > ### Install the [XCREMOTE APP](https://github.com/XCNav/XCRemote/blob/main/XCRemote.apk) on your android device. The APP will automaticaly download the respective file into your XCSoarData folder on your device. Starting XCSOAR 7.21 The download of the respective .xci file is not longer mandatory to operate as it selectable in XCSoar settings.
-
->[!Note]
->Alternatively you can download the [XCREMOTE.XCI or XCREMOTEXCV.xci](https://github.com/XCNav/XCRemote) file in your XCSOARData folder on your device.
-### 2.Öffne das Menü, wähle:
- *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse > Download und lade die GLB_XCI-remote-XCNav.xci file. oder wähle die heruntergeladene CONFIG_XCREMOTE&XCVARIO.XCI oder CONFIG_XCREMOTE.XCI
-  >###  Open the menu and goto: 
-*  Config > system > Look > Language/Input > Events> Download and install the GLB_XCI-remote-XCNav.xci file. or choose between your manually downloaded CONFIG_XCREMOTE&XCVARIO.XCI or CONFIG_XCREMOTE.XCI file.
-### 3.Starte XCSOAR neu 
+### 1.Öffne in XCSoar das Menü, wähle:
+ *  Konfig. > System > Aussehen > Sprache/Eingaben > Ereignisse > Download und lade die GLB_XCI-remote-XCNav.xci file. 
+  >###  Open the XCSoar settings menu and goto: 
+*  Config > system > Look > Language/Input > Events> Download and install the GLB_XCI-remote-XCNav.xci file. 
+### 2.Starte XCSOAR neu 
   >###  Restart XCSOAR
 
-### 4.Wenn Du das XCVARIO verwendest, muss dieses in den XCSoar NMEA Einstellungen auf Platz 1 oder 2 verbunden sein um die Steuerung via XCREMOTE zu ermöglichen. 
+### 3.Wenn Du das XCVARIO verwendest, muss dieses in den XCSoar NMEA Einstellungen auf Platz 1 oder 2 verbunden sein um die Steuerung via XCREMOTE zu ermöglichen. 
   >### If you use the XCVARIO, this must be configured on position 1 or 2 in the XCSOAR device settings.
 
 ### Stelle das XCVARIO unter SYSTEM>VARIO&S2F>S2F SETTINGS auf "EXTERNAL" um das XCVARIO komplett über deine XCREMOTE zu bedienen.
